@@ -1,0 +1,108 @@
+domain,category
+google.com,Big tech
+youtube.com,Big tech
+microsoft.com,Big tech
+apple.com,Big tech
+amazon.com,Big tech
+meta.com,Big tech
+netflix.com,Big tech
+openai.com,Big tech
+anthropic.com,Big tech
+ibm.com,Big tech
+oracle.com,Big tech
+cloudflare.com,Cloud & CDN
+aws.amazon.com,Cloud & CDN
+azure.microsoft.com,Cloud & CDN
+cloud.google.com,Cloud & CDN
+akamai.com,Cloud & CDN
+fastly.com,Cloud & CDN
+vercel.com,Cloud & CDN
+netlify.com,Cloud & CDN
+digitalocean.com,Cloud & CDN
+github.com,Developer
+gitlab.com,Developer
+stackoverflow.com,Developer
+pypi.org,Developer
+npmjs.com,Developer
+docker.com,Developer
+python.org,Developer
+rust-lang.org,Developer
+crates.io,Developer
+facebook.com,Social & messaging
+instagram.com,Social & messaging
+whatsapp.com,Social & messaging
+x.com,Social & messaging
+linkedin.com,Social & messaging
+reddit.com,Social & messaging
+tiktok.com,Social & messaging
+discord.com,Social & messaging
+signal.org,Social & messaging
+telegram.org,Social & messaging
+wikipedia.org,Media & news
+bbc.co.uk,Media & news
+nytimes.com,Media & news
+theguardian.com,Media & news
+reuters.com,Media & news
+elpais.com,Media & news
+elmundo.es,Media & news
+cnn.com,Media & news
+spotify.com,Media & news
+twitch.tv,Media & news
+ebay.com,E-commerce & payments
+shopify.com,E-commerce & payments
+paypal.com,E-commerce & payments
+stripe.com,E-commerce & payments
+aliexpress.com,E-commerce & payments
+zara.com,E-commerce & payments
+booking.com,E-commerce & payments
+airbnb.com,E-commerce & payments
+visa.com,E-commerce & payments
+mastercard.com,E-commerce & payments
+jpmorganchase.com,Banking
+bankofamerica.com,Banking
+wellsfargo.com,Banking
+citi.com,Banking
+hsbc.com,Banking
+barclays.co.uk,Banking
+bbva.es,Banking
+santander.com,Banking
+caixabank.es,Banking
+ing.com,Banking
+revolut.com,Banking
+coinbase.com,Banking
+binance.com,Banking
+whitehouse.gov,Government
+nist.gov,Government
+cisa.gov,Government
+nsa.gov,Government
+irs.gov,Government
+gov.uk,Government
+ncsc.gov.uk,Government
+europa.eu,Government
+lamoncloa.gob.es,Government
+agenciatributaria.gob.es,Government
+boe.es,Government
+bund.de,Government
+mit.edu,Universities
+stanford.edu,Universities
+harvard.edu,Universities
+ox.ac.uk,Universities
+cam.ac.uk,Universities
+ethz.ch,Universities
+ufv.es,Universities
+uc3m.es,Universities
+upm.es,Universities
+ucm.es,Universities
+bendingspoons.com,Software
+dropbox.com,Software
+notion.so,Software
+slack.com,Software
+zoom.us,Software
+adobe.com,Software
+salesforce.com,Software
+atlassian.com,Software
+figma.com,Software
+evernote.com,Software
+vimeo.com,Software
+brightcove.com,Software
+eventbrite.com,Software
