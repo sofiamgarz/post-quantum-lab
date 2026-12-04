@@ -1,0 +1,38 @@
+[project]
+name = "post-quantum-lab"
+version = "0.1.0"
+description = "ML-KEM from FIPS 203, lattice attacks on toy LWE, Shor's algorithm in Qiskit and a post-quantum TLS scanner"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.26", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+quantum = ["qiskit>=1.2", "qiskit-aer>=0.15"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+pqlab = "pqlab.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pqlab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["network: needs internet access (skipped unless PQLAB_NETWORK=1)"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["N802"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/pqlab/mlkem/sampling.py" = ["N802"]
