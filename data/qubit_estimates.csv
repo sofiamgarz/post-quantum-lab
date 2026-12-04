@@ -1,0 +1,25 @@
+year,authors,target,logical_qubits,logical_bound,physical_qubits,physical_bound,runtime,hardware,assumptions,source
+2003,Beauregard,RSA-2048,4099,=,,,,circuit only,2n+3 qubits (computed for n=2048),https://arxiv.org/abs/quant-ph/0205095
+2003,Proos & Zalka,ECC-256,1500,~,,,,circuit only,about 1500 logical qubits for 256-bit ECC,https://arxiv.org/abs/quant-ph/0301141
+2003,Proos & Zalka,RSA-2048,4096,=,,,,circuit only,2n qubits,https://arxiv.org/abs/quant-ph/0301141
+2012,Fowler et al.,RSA-2048,4000,~,1000000000,~,26.7 h,surface code,2000-bit N; p = 1e-3,https://arxiv.org/abs/1208.0928
+2017,Roetteler et al.,ECC-256,2330,=,,,,circuit only,P-256; 1.26e11 Toffoli,https://arxiv.org/abs/1706.06752
+2019,Gidney & Ekera,RSA-2048,6189,~,20000000,=,8 h,surface code,p = 1e-3; 1 us cycle (logical count computed from 3n + 0.002 n lg n),https://arxiv.org/abs/1905.09749
+2020,Haner et al.,ECC-256,2124,=,,,,circuit only,P-256 low-width variant,https://arxiv.org/abs/2001.09580
+2021,Webber et al.,ECC-256,,,13000000,=,1 day,surface code (trapped-ion model),secp256k1; p = 1e-3,https://arxiv.org/abs/2108.12371
+2023,Gouzien et al.,ECC-256,,,126133,=,9 h,cat qubits,loss ratio 1e-5; 500 ns cycle,https://arxiv.org/abs/2302.06639
+2023,Litinski,ECC-256,6000,=,9400000,=,3.8 h,surface code,2D-local baseline; error at 10% of threshold,https://arxiv.org/abs/2306.08585
+2024,Chevignard et al.,RSA-2048,1730,=,,,,circuit only,about 40 runs of 2^36 Toffoli,https://eprint.iacr.org/2024/222
+2025,Gidney,RSA-2048,1399,=,897864,=,4.96 days,surface code,p = 1e-3; 1 us cycle; reported as < 1M qubits and < 1 week,https://arxiv.org/abs/2505.15917
+2026,Webster et al.,RSA-2048,,,94000,~,about 1 month,qLDPC codes,p = 1e-3; non-local connectivity,https://arxiv.org/abs/2602.11457
+2026,Cain et al.,RSA-2048,1480,<=,102000,~,97 days,neutral atoms,1 ms cycle; p ~ 0.09%,https://arxiv.org/abs/2603.28627
+2026,Cain et al.,ECC-256,1224,<=,26000,~,10 days,neutral atoms,1 ms cycle; p ~ 0.09%,https://arxiv.org/abs/2603.28627
+2026,Babbush et al.,ECC-256,1200,<,500000,<,18-23 min,surface code,secp256k1; p = 1e-3; circuits withheld and validated by a zero-knowledge proof,https://arxiv.org/abs/2603.28846
+2026,Mundada et al.,RSA-2048,,,381000,~,9.2 days,surface code,grid coupling,https://arxiv.org/abs/2604.06319
+2026,Chevignard et al.,ECC-256,1193,=,,,,circuit only,P-256; 22 runs,https://eprint.iacr.org/2026/280
+2026,Xue & Covey,RSA-2048,,,477500,=,206 days,neutral atoms,p = 1e-3; 1 ms measurement,https://arxiv.org/abs/2605.03951
+2026,Luo et al.,ECC-256,835,=,,,,circuit only,256-bit prime-field curves,https://arxiv.org/abs/2607.13816
+2026,Haner et al. (IonQ),ECC-256,1457,=,19397,=,25.7 days,trapped ions,secp256k1; p = 1e-4,https://arxiv.org/abs/2609.05625
+2026,Pappalardo et al.,RSA-2048,,,22593,=,3.14 days,cat qubits,phase-flip 5e-4; 1 us cycle,https://arxiv.org/abs/2610.37839
+2026,Pappalardo et al.,ECC-256,,,30000,<=,1 h,cat qubits,secp256k1,https://arxiv.org/abs/2610.37839
+2026,Sharma & Lau,RSA-2048,1450,=,1000000,<,2.7 days,surface code,Gidney's surface-code model,https://arxiv.org/abs/2611.08907
