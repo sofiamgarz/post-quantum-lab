@@ -1,0 +1,2 @@
+macOS-26.3-arm64-arm-64bit-Mach-O arm64
+OpenSSL 3.6.5 29 Sep 2026 (Library: OpenSSL 3.6.5 29 Sep 2026)
